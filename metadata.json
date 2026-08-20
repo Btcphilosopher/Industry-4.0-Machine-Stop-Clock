@@ -1,0 +1,6 @@
+{
+  "name": "Rust Industry 4.0 Machine Stop Clock",
+  "description": "A high-precision Industry 4.0 machine stop-clock, OEE engine, downtime intelligence, micro-stop detector, and event historian platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
